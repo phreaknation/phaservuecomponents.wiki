@@ -1,4 +1,4 @@
 **To be Developed**
 
 ## Description
-Shows a number that can be animated in various ways.
+Hand cursor that can cycle through various objects via user interaction
