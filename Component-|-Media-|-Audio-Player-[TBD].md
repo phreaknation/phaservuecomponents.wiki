@@ -1,4 +1,4 @@
 **To be Developed**
 
 ## Description
-A style-able audio player.
+A stylable audio player.
