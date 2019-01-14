@@ -5,8 +5,8 @@ Welcome to the Phaser VueJS Components wiki!
 ## Components
 
 ### Game
-* [Damage Indicator](https://github.com/phreaknation/phaservuecomponents/wiki/Component-%7C-Game-%7C-Damage-Indicator-%5BTBD%5D)
 * [Dialog](https://github.com/phreaknation/phaservuecomponents/wiki/Component-%7C-Game-%7C-Dialog)
+* [Floating Indicator](https://github.com/phreaknation/phaservuecomponents/wiki/Component-%7C-Game-%7C-Floating-Indicator-%5BTBD%5D)
 * [Handy](https://github.com/phreaknation/phaservuecomponents/wiki/Component-%7C-Game-%7C-Handy-%5BTBD%5D)
 * [Name Plate](https://github.com/phreaknation/phaservuecomponents/wiki/Component-%7C-Game-%7C-Name-Plate-%5BTBD%5D)
 * [Screen Splatter](https://github.com/phreaknation/phaservuecomponents/wiki/Component-%7C-Game-%7C-Screen-Splatter-%5BTBD%5D)
