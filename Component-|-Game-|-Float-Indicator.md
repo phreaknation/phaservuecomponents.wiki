@@ -4,7 +4,7 @@
 Shows a number that can be animated in various ways.
 
 ## Example
-
+[Video](https://phaserjs.slack.com/messages/CFBQY7DEV/)
 
 
 ### Including in a Vue file
