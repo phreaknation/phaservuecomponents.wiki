@@ -11,9 +11,9 @@ These are various settings that can be passed into the theme object. All paramet
 ## Example
 ```
 {
-  animationDuration: '1000ms';
-  animationDelay: '0ms';
-  animationIterationCount: 1;
-  animationTimingFunction: 'ease-out';
+  animationDuration: '1000ms',
+  animationDelay: '0ms',
+  animationIterationCount: 1,
+  animationTimingFunction: 'ease-out',
 }
 ```
